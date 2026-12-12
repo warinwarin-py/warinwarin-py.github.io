@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warinthon Kongjan CX Portfolio</title>
+<meta name="claude:search" content="A bilingual English and Thai job-application portfolio for customer experience, consumer insight and market research roles, styled as a researcher's case files with a language switch. A white page with paper, peach and sage folder cards; each opens into a full case write-up from context to research, insights, action and outcome, with drawn flow diagrams and a small survey bar chart. Also known as a UX research portfolio, CV site or case-study website.">
+<meta name="description" content="Warinthon Kongjan: customer and consumer insight, R&amp;D in digital health and dietary supplements. Case studies on turning customer questions into research, insights and product decisions.">
+<meta property="og:title" content="Warinthon Kongjan Portfolio">
+<meta property="og:description" content="I turn customer questions into research, insights, and product decisions.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..700&family=Instrument+Sans:wght@400..700&family=Noto+Serif+Thai:wght@500..700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  calm, evidence-led, a little crafted: a hiring manager for insight roles scans it and trusts every line
+   IDEA   a researcher's case files: folders on a dark desk, each opening into a paper write-up
+   PICTURE three folder cards in paper, peach and sage with real product and app images; drawn flows inside the files
+   COLOUR charcoal desk #1d1f24, paper #f1efe9, peach #e9b8a0 as the accent, sage #c9d8cf as support
+   TYPE   Fraunces (serif, italic accents) for display, Instrument Sans for text
+   LAYOUT big serif headline with role beside it, folders below; case views are paper sheets on the desk */
+:root{color-scheme:dark;--desk:#1d1f24;--desk2:#26282e;--ink:#f1efe9;--soft:#aeaba4;--line:#363840;--paper:#f1efe9;--pink:#e9b8a0;--sage:#c9d8cf;--dark:#18191c;--dsoft:#5f5a54;--dline:#d9d4ca;--disp:Fraunces,"Noto Serif Thai",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;background:var(--desk)}
+body{margin:0;background:var(--desk);color:var(--ink);font:16.5px/1.6 "Instrument Sans","IBM Plex Sans Thai",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--disp);font-weight:600;line-height:1.08;letter-spacing:-.015em;text-wrap:balance;margin:0}
+h1 em,h2 em{font-style:italic;color:var(--pink);font-weight:500}
+p{margin:0 0 .9em;max-width:68ch}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+::selection{background:var(--pink);color:var(--dark)}
+:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(56px,8vw,104px)}
+.soft{color:var(--soft)}
+html[lang=en] .th,html[lang=th] .en{display:none!important}
+html[lang=th] body{line-height:1.75}
+html[lang=th] h1,html[lang=th] h2,html[lang=th] h3,html[lang=th] h4{line-height:1.32;letter-spacing:0}
+html[lang=th] em{font-style:normal}
+.nb{white-space:nowrap;display:inline!important;font-size:inherit!important;color:inherit!important;line-height:inherit!important}
+html[lang=th] .tag,html[lang=th] .step>h2,html[lang=th] .sk h3{letter-spacing:0;font-size:14px}
+.tag{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:rgba(29,31,36,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;min-height:62px}
+.nav .me{font-weight:700;text-decoration:none;white-space:nowrap}
+.nav .links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav .links a{flex:none;padding:8px 12px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;color:var(--soft)}
+.nav .links a:hover{color:var(--ink);background:var(--desk2)}
+.lang{flex:none;display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{min-height:34px;min-width:44px;padding:0 12px;border:0;border-radius:999px;background:transparent;color:var(--soft);font:600 14px/1 "Instrument Sans","IBM Plex Sans Thai",sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--paper);color:var(--dark)}
+@media (max-width:560px){.nav .me{display:none}.nav .links{margin-left:0}}
+</style>
+<nav class="nav" aria-label="Main"><div class="wrap">
+  <a class="me" href="#top"><span class="en">Warinthon Kongjan</span><span class="th">วรินทร คงจันทร์</span></a>
+  <div class="links"><a href="#work"><span class="en">Case studies</span><span class="th">กรณีศึกษา</span></a><a href="#other"><span class="en">Other work</span><span class="th">ผลงานอื่น</span></a><a href="#about"><span class="en">About</span><span class="th">เกี่ยวกับผม</span></a><a href="#skills"><span class="en">Skills</span><span class="th">ทักษะ</span></a><a href="#contact"><span class="en">Contact</span><span class="th">ติดต่อ</span></a></div>
+  <div class="lang" role="group" aria-label="Language"><button type="button" data-l="th" aria-pressed="false">ไทย</button><button type="button" data-l="en" aria-pressed="true">EN</button></div>
+</div></nav>
+
+<main id="home">
+
+<style>
+.hero{padding-block:clamp(44px,6vw,80px) clamp(36px,4vw,56px)}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(24px,5vw,64px);align-items:end}
+.hero h1{font-size:clamp(40px,6vw,76px);line-height:1.02}
+.who{display:grid;gap:14px}
+.who .id{display:flex;align-items:center;gap:14px}
+.who .id img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 22%;border:2px solid var(--line)}
+.who .id b{display:block;font-size:17px}
+.who .id span{font-size:14.5px;color:var(--soft)}
+.who .id b span{font-size:inherit;color:inherit}
+.who p{margin:0;color:var(--soft);font-size:15.5px}
+.reloc{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14.5px;color:var(--ink)!important}
+.reloc i{width:8px;height:8px;border-radius:50%;background:var(--sage)}
+.contact .reloc{color:var(--dark)!important;margin-top:14px}.contact .reloc i{background:var(--dark)}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.cta:empty{display:none}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--paper);background:var(--paper);color:var(--dark);font:600 15px/1 "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer;transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn svg{width:16px;height:16px}
+@media (max-width:820px){.hero .top{grid-template-columns:1fr}}
+</style>
+<header class="wrap hero" id="top">
+  <div class="top">
+    <h1><span class="en">I turn customer questions into <em>research, insights</em> and product decisions.</span><span class="th">ผมเปลี่ยน<span class="nb">คำถาม</span>ของ<span class="nb">ลูกค้า</span> ให้เป็น<em><span class="nb">งานวิจัย</span> <span class="nb">อินไซต์</span></em> และการ<span class="nb">ตัดสินใจ</span> ด้าน<span class="nb">ผลิตภัณฑ์</span></span></h1>
+    <div class="who">
+      <div class="id"><img src="portrait3.webp" alt="Portrait of Warinthon Kongjan" width="314" height="405"><div><b><span class="en">Warinthon Kongjan</span><span class="th">วรินทร คงจันทร์</span></b><span>Customer &amp; Consumer Insight</span></div></div>
+      <p><span class="en">R&amp;D in Digital Health &amp; Dietary Supplements. 2+ years as an R&amp;D Officer.</span><span class="th"><span class="nb">งานวิจัย</span>และพัฒนาด้าน<span class="nb">สุขภาพดิจิทัล</span>และ<span class="nb">ผลิตภัณฑ์เสริมอาหาร</span> <span class="nb">ประสบการณ์</span>กว่า 2 ปีใน<span class="nb">ตำแหน่ง</span> R&amp;D Officer</span></p>
+      <p class="reloc"><i></i><span class="en">Open to relocating to Bangkok</span><span class="th">พร้อมย้ายมาทำงานที่<span class="nb">กรุงเทพฯ</span></span></p>
+      <div class="cta">
+        <a class="btn" href="mailto:warin8674@gmail.com"><span class="en">Email me</span><span class="th">ส่งอีเมล</span></a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.files{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:18px;padding-top:18px}
+.file{position:relative;display:flex;flex-direction:column;background:var(--paper);color:var(--dark);border-radius:4px 16px 16px 16px;padding:22px 22px 20px;text-decoration:none;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.file::before{content:"";position:absolute;left:0;top:-16px;width:128px;height:18px;background:inherit;border-radius:10px 10px 0 0}
+.file:hover{transform:translateY(-6px) rotate(-.4deg)}
+.file .tag{color:var(--dsoft)}
+.file h3{font-size:clamp(21px,2vw,25px);margin:10px 0 8px}
+.file p{margin:0;font-size:15px;color:#3f3b37}
+.file .im{margin-top:16px;border-radius:10px;overflow:hidden;background:#fff;aspect-ratio:16/11}
+.file .im img{width:100%;height:100%;object-fit:contain;padding:8px}
+.file .im.cover img{object-fit:cover;padding:0}
+.file .go{margin-top:16px;font-weight:700;font-size:15px;display:flex;justify-content:space-between;align-items:center}
+.file .go i{font-style:normal;width:34px;height:34px;border-radius:50%;background:var(--dark);color:var(--paper);display:grid;place-items:center;transition:transform .3s}
+.file:hover .go i{transform:translateX(4px)}
+.file.p2{background:var(--pink)}.file.p3{background:var(--sage)}
+@media (max-width:900px){.files{grid-template-columns:1fr 1fr;row-gap:36px}.files .file:first-child{grid-column:1/-1}}
+@media (max-width:600px){.files{grid-template-columns:1fr}}
+.sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,4vw,56px);align-items:end;margin-bottom:clamp(36px,4vw,52px)}
+.sec-h h2{font-size:clamp(32px,4vw,48px)}
+.sec-h p{margin:0;color:var(--soft)}
+@media (max-width:760px){.sec-h{grid-template-columns:1fr}}
+</style>
+<section class="wrap" id="work" style="padding-bottom:clamp(56px,8vw,104px)">
+  <div class="sec-h"><h2><span class="en">Case <em>studies</em></span><span class="th">กรณี<em>ศึกษา</em></span></h2><p><span class="en">Each one reads the same way: context, research, insights, action, outcome, and what I learned. Open a file for the full story.</span><span class="th">ทุกเรื่องเล่าในลำดับเดียวกัน คือ บริบท <span class="nb">การวิจัย</span> <span class="nb">อินไซต์</span> การลงมือทำ และผลลัพธ์ และสิ่งที่ได้<span class="nb">เรียนรู้</span> เปิดแฟ้มเพื่ออ่านเรื่องเต็ม</span></p></div>
+  <div class="files">
+    <a class="file" href="#case-kids">
+      <span class="tag"><span class="en">Case file · Consumer research</span><span class="th">แฟ้มกรณีศึกษา · วิจัยผู้บริโภค</span></span>
+      <h3><span class="en">I.M.M.U 1 for Kids: from a customer question to a premium kids' product</span><span class="th">I.M.M.U 1 for Kids: จาก<span class="nb">คำถาม</span>ของ<span class="nb">ลูกค้า</span> สู่<span class="nb">ผลิตภัณฑ์</span><span class="nb">พรีเมียม</span> สำหรับเด็ก</span></h3>
+      <p><span class="en">Existing customers asked for a kids' version. Interviews, competitor and review analysis, a blind sensory test and a packaging survey shaped the positioning, formula and pack. Funded by NIA in 2026.</span><span class="th"><span class="nb">ลูกค้า</span>เดิมถามหาสูตรสำหรับเด็ก การ<span class="nb">สัมภาษณ์</span> การ<span class="nb">วิเคราะห์</span>คู่แข่งและรีวิว การทดสอบแบบ Blind Test และแบบสำรวจ<span class="nb">บรรจุภัณฑ์</span> ช่วยกำหนด<span class="nb">ตำแหน่ง</span>สินค้า สูตร และ<span class="nb">บรรจุภัณฑ์</span> ได้รับทุน NIA ปี 2569</span></p>
+      <div class="im cover"><img style="object-position:50% 18%" src="kids-gummy.webp" alt="An I.M.M.U 1 for Kids gummy sample held in a cup" loading="lazy"></div>
+      <span class="go"><span class="en">Open case file</span><span class="th">เปิดแฟ้ม</span> <i>→</i></span>
+    </a>
+    <a class="file p2" href="#case-immu">
+      <span class="tag"><span class="en">Case file · Customer survey</span><span class="th">แฟ้มกรณีศึกษา · แบบสำรวจ<span class="nb">ลูกค้า</span></span></span>
+      <h3><span class="en">I.M.M.U 1: what drives purchase decisions</span><span class="th">I.M.M.U 1: อะไรทำให้ <span class="nb">ลูกค้า</span><span class="nb">ตัดสินใจ</span>ซื้อ</span></h3>
+      <p><span class="en">A survey of about 50 customers showed what they worry about and what makes them buy.</span><span class="th">แบบสำรวจ<span class="nb">ลูกค้า</span>ราว 50 คน แสดงให้เห็นว่า<span class="nb">ลูกค้า</span>กังวลเรื่องอะไร และอะไรทำให้<span class="nb">ตัดสินใจ</span>ซื้อ</span></p>
+      <div class="im"><img src="immu1.webp" alt="Three team members holding a certificate behind I.M.M.U 1 packaging, a tin and a pouch, with its ingredients" loading="lazy"></div>
+      <span class="go"><span class="en">Open case file</span><span class="th">เปิดแฟ้ม</span> <i>→</i></span>
+    </a>
+    <a class="file p3" href="#case-amdoctor">
+      <span class="tag"><span class="en">Case file · Patient research</span><span class="th">แฟ้มกรณีศึกษา · วิจัยผู้ป่วย</span></span>
+      <h3><span class="en">Health Me AmDoctor: designing around patient anxiety</span><span class="th">Health Me AmDoctor: ออกแบบจาก <span class="nb">ความกังวล</span>ของผู้ป่วย</span></h3>
+      <p><span class="en">Interviews found three pain points before a doctor's visit. Field-tested in 4 hospitals.</span><span class="th">การ<span class="nb">สัมภาษณ์</span>พบ Pain Point 3 ข้อก่อนพบแพทย์ ทดสอบ<span class="nb">ภาคสนาม</span>ใน 4 <span class="nb">โรงพยาบาล</span></span></p>
+      <div class="im"><img src="hm-phones2.webp" alt="Health Me AmDoctor mobile screens" loading="lazy"></div>
+      <span class="go"><span class="en">Open case file</span><span class="th">เปิดแฟ้ม</span> <i>→</i></span>
+    </a>
+  </div>
+</section>
+
+<style>
+.others{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.others>.ow:last-child:nth-child(odd){grid-column:1/-1}
+.ow{display:grid;grid-template-columns:112px minmax(0,1fr);gap:18px;align-items:start;background:var(--desk2);border:1px solid var(--line);border-radius:14px;padding:16px}
+.ow .thumb{width:112px;aspect-ratio:1;border-radius:10px;background:#fff;overflow:hidden}
+.ow .thumb img{width:100%;height:100%;object-fit:cover}
+.ow h3{font-size:20px;margin-bottom:6px}
+.ow p{margin:0;font-size:15px;color:var(--soft)}
+.ow ul{margin:6px 0 0;padding-left:1.1em;font-size:15px;color:var(--soft)}
+.ow li{margin-bottom:3px}
+@media (max-width:820px){.others{grid-template-columns:1fr}}
+@media (max-width:420px){.ow{grid-template-columns:72px minmax(0,1fr);gap:14px}.ow .thumb{width:72px}}
+</style>
+<section class="band" id="other" style="border-top:1px solid var(--line)"><div class="wrap">
+  <div class="sec-h"><h2><span class="en">Other <em>work</em></span><span class="th">ผลงาน<em>อื่นๆ</em></span></h2><p><span class="en">Shorter projects from the same role: prototypes, automation, grants and a customer channel.</span><span class="th">งานอื่นจาก<span class="nb">ตำแหน่ง</span>เดียวกัน ทั้ง Prototype ระบบ<span class="nb">อัตโนมัติ</span> การขอทุน และช่องทางสื่อสารกับ<span class="nb">ลูกค้า</span></span></p></div>
+  <div class="others">
+    <article class="ow">
+      <a class="thumb" href="hm-chat-flow.webp" target="_blank" rel="noopener" style="display:block"><img src="hm-chat-thumb.webp" alt="Health Me Chat prototype in Figma: screens linked by the interaction flow (opens the full flow)" width="360" height="360" loading="lazy"></a>
+      <div><h3><span class="en">Hospital system prototypes</span><span class="th">Prototype ระบบ<span class="nb">โรงพยาบาล</span></span></h3><p><span class="en">Figma prototypes for Health Me Chat, Health_STEP and a hospital queue management system, with separate flows for four user groups: patients, nurses, doctors and pharmacy.</span><span class="th">Prototype ใน Figma ของ Health Me Chat, Health_STEP และระบบจัดการคิว<span class="nb">โรงพยาบาล</span> แยก Flow ตามผู้ใช้ 4 กลุ่ม ได้แก่ ผู้ป่วย พยาบาล แพทย์ และฝ่ายเภสัชกรรม</span></p></div>
+    </article>
+    <article class="ow">
+      <div class="thumb"><img src="bot-devices.webp" alt="Stock bot in LINE and the Google Sheets log" loading="lazy"></div>
+      <div><h3><span class="en">Warehouse reporting bot</span><span class="th">บอทรายงานคลังสินค้า</span></h3><p><span class="en">Built with Claude Code. Logs LINE stock reports to Google Sheets and flags mismatches against the latest physical count. Used for about 6 months; the data team stopped re-keying reports, saving about 15 minutes a day.</span><span class="th">สร้างด้วย Claude Code บันทึกรายงานสต็อกจาก LINE ลง Google Sheets และแจ้งเตือนเมื่อไม่ตรงกับยอดที่นับจริงล่าสุด ใช้งานราว 6 เดือน ทีมข้อมูลไม่ต้องคีย์ซ้ำ ประหยัดเวลาราว 15 นาทีต่อวัน</span></p></div>
+    </article>
+    <article class="ow">
+      <div class="thumb"><img src="grants-logos.webp" alt="Logos of the Health Systems Research Institute (HSRI) and the National Innovation Agency (NIA)" width="360" height="360" loading="lazy"></div>
+      <div><h3><span class="en">Grants</span><span class="th">ทุนวิจัยและนวัตกรรม</span></h3><ul>
+        <li><span class="en">Led the grant team for I.M.M.U Gummies, the I.M.M.U 1 for Kids product (NIA, 2026; funded)</span><span class="th">นำทีมขอทุน I.M.M.U Gummies ซึ่งคือ<span class="nb">ผลิตภัณฑ์</span> I.M.M.U 1 for Kids (NIA, 2569 ได้รับทุน)</span></li>
+        <li><span class="en">Pitch and on-site market testing for J-Noble Plus Luteina (NIA, 2025)</span><span class="th">Pitch และลงพื้นที่ทดสอบตลาด J-Noble Plus Luteina (NIA, 2568)</span></li>
+        <li><span class="en">Technology documentation for the orthopedic platform (HSRI, 2025)</span><span class="th">จัดทำเอกสารเทคโนโลยีของแพลตฟอร์ม<span class="nb">ออร์โธปิดิกส์</span> (สวรส., 2568)</span></li>
+      </ul></div>
+    </article>
+    <article class="ow">
+      <div class="thumb"><img src="fd-phone.webp" alt="FootDNA app splash screen on a phone" width="360" height="360" loading="lazy"></div>
+      <div><h3><span class="en">FootDNA customer channel</span><span class="th">ช่องทาง<span class="nb">ลูกค้า</span> FootDNA</span></h3><p><span class="en">Set up the FootDNA LINE OA, including the rich menu and auto-replies, and designed how-to-use, download and foot-care guide visuals in Illustrator and Photoshop.</span><span class="th">ตั้งค่า LINE OA ของ FootDNA ทั้ง Rich Menu และข้อความตอบกลับ<span class="nb">อัตโนมัติ</span> และออกแบบภาพวิธีใช้งาน วิธีดาวน์โหลด และคำแนะนำการดูแลเท้า ด้วย Illustrator และ Photoshop</span></p></div>
+    </article>
+    <article class="ow">
+      <a class="thumb" href="booth-gallery.webp" target="_blank" rel="noopener" style="display:block"><img src="booth-thumb.webp" alt="Warinthon at a trade booth with health products on display (opens more booth photos)" width="360" height="360" loading="lazy"></a>
+      <div><h3><span class="en">Trade booths &amp; hospital visits</span><span class="th">ออกบูธและ<span class="nb">นำเสนอ</span>ที่<span class="nb">โรงพยาบาล</span></span></h3><p><span class="en">Supported trade booths and exhibitions alongside the sales team (two or more a year), and presented orthotic insoles to five hospitals in Songkhla.</span><span class="th">สนับสนุนการออกบูธและงานแสดงสินค้าร่วมกับทีมขาย (ปีละ 2 ครั้งขึ้นไป) และนำเสนอแผ่นรองเท้าเพื่อสุขภาพแก่<span class="nb">โรงพยาบาล</span> 5 แห่งในจังหวัดสงขลา</span></p></div>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,64px);align-items:start}
+.about .big{font-family:var(--disp);font-size:clamp(22px,2.4vw,30px);line-height:1.35;max-width:30ch;font-weight:500}
+.about .big em{color:var(--pink)}
+.mind{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;align-items:start;background:var(--paper);color:var(--dark);border-radius:4px 16px 16px 16px;padding:20px;position:relative;margin-top:16px}
+.mind::before{content:"";position:absolute;left:0;top:-14px;width:100px;height:16px;background:inherit;border-radius:10px 10px 0 0}
+.mind img{width:84px;height:auto}
+.mind h3{font-size:19px;margin-bottom:6px}
+.mind p{margin:0;font-size:15px}
+.mind .src{margin-top:8px;font-size:13.5px;color:var(--dsoft)}
+@media (max-width:820px){.about{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about" style="border-top:1px solid var(--line)"><div class="wrap about">
+  <div>
+    <h2 style="font-size:clamp(32px,4vw,48px);margin-bottom:24px"><span class="en">About</span><span class="th">เกี่ยวกับผม</span></h2>
+    <p class="big"><span class="en">I'm fascinated by the question of <em>why</em>: why customers choose, buy, or change their minds. Finding the insight behind a decision is the part of the work I enjoy most, and the most challenging.</span><span class="th">ผมสนใจ<span class="nb">คำถาม</span>ว่า <em>“ทำไม”</em> ทำไม<span class="nb">ลูกค้า</span>ถึงเลือก ซื้อ หรือเปลี่ยนใจ การค้นหา<span class="nb">อินไซต์</span>เบื้องหลังการ<span class="nb">ตัดสินใจ</span> คือส่วนของงานที่ผมสนุกที่สุด และท้าทายที่สุด</span></p>
+    <p class="soft"><span class="en">I spent 2+ years as an R&amp;D Officer at Health Innovation &amp; Design Co., Ltd. (May 2024 – Jul 2026), working across digital health and dietary supplements.</span><span class="th">ผมทำงานเป็น R&amp;D Officer ที่ Health Innovation &amp; Design Co., Ltd. กว่า 2 ปี (พ.ค. 2567 – ก.ค. 2569) ในงานด้าน<span class="nb">สุขภาพดิจิทัล</span>และ<span class="nb">ผลิตภัณฑ์เสริมอาหาร</span></span></p>
+  </div>
+  <aside class="mind">
+    <img src="munger.webp" alt="Watercolour portrait of Charlie Munger" loading="lazy">
+    <div>
+      <h3><span class="en">How I keep learning</span><span class="th">วิธีที่ผมเรียนรู้อยู่เสมอ</span></h3>
+      <p><span class="en">Charlie Munger said the people he saw rise were often not the smartest, but <q>learning machines</q> who went to bed each night a little wiser. I try to work that way: every survey, test and interview teaches me something I bring to the next project.</span><span class="th">Charlie Munger เคยกล่าวว่า คนที่เขาเห็นประสบความสำเร็จมักไม่ใช่คนที่ฉลาดที่สุด แต่เป็น <q>learning machines</q> ที่เข้านอนทุกคืนพร้อมความรู้มากกว่าตอนตื่นนอนเล็กน้อย ผมพยายามทำงานแบบนั้น ทุกแบบสำรวจ การทดสอบ และการ<span class="nb">สัมภาษณ์</span> สอนบางอย่างที่ผมนำไปใช้กับโปรเจกต์ถัดไป</span></p>
+      <p class="src"><span class="en">Charlie Munger, USC Gould School of Law commencement, 2007</span><span class="th">Charlie Munger สุนทรพจน์ในพิธีรับปริญญา USC Gould School of Law ปี 2007</span></p>
+    </div>
+  </aside>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.sk h3{font-family:"Instrument Sans",sans-serif;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-bottom:14px;padding-top:14px;border-top:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-weight:600;font-size:14.5px;background:var(--desk2)}
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(32px,4vw,48px)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.row span:last-child{color:var(--soft);white-space:nowrap;font-variant-numeric:tabular-nums}
+.row b span,.row .soft span{color:inherit!important;white-space:normal!important}
+@media (max-width:820px){.skills,.edu{grid-template-columns:1fr}}
+</style>
+<section class="band" id="skills" style="border-top:1px solid var(--line)"><div class="wrap">
+  <div class="sec-h"><h2><span class="en">Skills &amp; <em>tools</em></span><span class="th">ทักษะและ<em>เครื่องมือ</em></span></h2><p><span class="en">What I use to go from a customer question to a decision.</span><span class="th">สิ่งที่ผมใช้ ตั้งแต่<span class="nb">คำถาม</span>ของ<span class="nb">ลูกค้า</span>ไปจนถึงการ<span class="nb">ตัดสินใจ</span></span></p></div>
+  <div class="skills">
+    <div class="sk"><h3><span class="en">Research</span><span class="th"><span class="nb">การวิจัย</span></span></h3><ul class="chips"><li><span class="en">Surveys &amp; customer interviews</span><span class="th">แบบสำรวจและ<span class="nb">สัมภาษณ์</span><span class="nb">ลูกค้า</span></span></li><li><span class="en">Competitor &amp; market analysis</span><span class="th"><span class="nb">วิเคราะห์</span>คู่แข่งและตลาด</span></li><li><span class="en">Competitor review analysis</span><span class="th"><span class="nb">วิเคราะห์</span>รีวิวของคู่แข่ง</span></li><li><span class="en">Field testing</span><span class="th">ทดสอบ<span class="nb">ภาคสนาม</span></span></li><li><span class="en">Blind sensory testing</span><span class="th">ทดสอบ<span class="nb">ประสาทสัมผัส</span>แบบ Blind Test</span></li></ul></div>
+    <div class="sk"><h3><span class="en">Analysis &amp; communication</span><span class="th">การ<span class="nb">วิเคราะห์</span>และการสื่อสาร</span></h3><ul class="chips"><li><span class="en">Pain point &amp; purchase driver analysis</span><span class="th"><span class="nb">วิเคราะห์</span> Pain Point และปัจจัยการซื้อ</span></li><li><span class="en">Customer journey mapping</span><span class="th">ทำ Customer Journey Map</span></li><li><span class="en">Data storytelling</span><span class="th">เล่าเรื่องด้วยข้อมูล</span></li><li><span class="en">Reports &amp; slides</span><span class="th">รายงานและสไลด์</span></li></ul></div>
+    <div class="sk"><h3><span class="en">Tools</span><span class="th">เครื่องมือ</span></h3><ul class="chips"><li>Excel</li><li>Google Sheets &amp; Forms</li><li>Figma</li><li>Microsoft Office</li><li>Adobe Illustrator</li><li>Adobe Photoshop</li><li>Claude Code</li><li>ChatGPT</li><li>Gemini</li></ul></div>
+  </div>
+  <div class="edu">
+    <div class="sk"><h3><span class="en">Courses</span><span class="th">หลักสูตร</span></h3>
+      <div class="row"><span><b>Foundations: Data, Data, Everywhere</b><br><span class="soft">Google, Coursera</span></span><span><span class="en">2026</span><span class="th">2569</span></span></div>
+      <div class="row"><span><b>Claude 101</b><br><span class="soft">Anthropic</span></span><span><span class="en">2026</span><span class="th">2569</span></span></div>
+      <div class="row"><span><b>Writing 101: A Tool for Thinking</b><br><span class="soft">DataRockie School</span></span><span><span class="en">2025</span><span class="th">2568</span></span></div>
+    </div>
+    <div class="sk"><h3><span class="en">Education</span><span class="th">การศึกษา</span></h3>
+      <div class="row"><span><b><span class="en">B.Sc. Information Technology</span><span class="th">วท.บ. <span class="nb">เทคโนโลยีสารสนเทศ</span></span></b><br><span class="soft"><span class="en">Songkhla Rajabhat University</span><span class="th"><span class="nb">มหาวิทยาลัยราชภัฏสงขลา</span></span></span></span><span><span class="en">2019 – 2022</span><span class="th">2562 – 2565</span></span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(20px,4vw,56px);align-items:center}
+.side>img{border-radius:12px;max-height:400px;width:auto;justify-self:center;transform:rotate(2deg);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.strip{display:grid;grid-template-columns:.8fr .88fr .8fr 1.777fr;gap:14px;margin-top:clamp(32px,4vw,48px);align-items:start}
+.strip a{display:block;border-radius:10px;overflow:hidden;transition:transform .3s cubic-bezier(.2,.8,.2,1);box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.strip a:hover{transform:translateY(-4px)}
+.strip img{width:100%;height:auto}
+@media (max-width:700px){.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.strip a{flex:none;scroll-snap-align:start}.strip img{height:240px;width:auto;max-width:none}}
+.strip-note{margin:10px 0 0;font-size:14px}
+.side h3{font-size:clamp(24px,2.6vw,32px);margin:8px 0 12px}
+@media (max-width:760px){.side{grid-template-columns:1fr}.side img{max-height:320px}}
+</style>
+<section class="band" id="side" style="border-top:1px solid var(--line)"><div class="wrap side">
+  <div>
+    <span class="tag soft"><span class="en">Side project</span><span class="th">โปรเจกต์ส่วนตัว</span></span>
+    <h3><span class="en">Skin and skincare, told as a <em style="color:var(--pink)">comic</em></span><span class="th">เล่าเรื่องผิวและสกินแคร์ ผ่าน<em style="color:var(--pink)">การ์ตูน</em></span></h3>
+    <p class="soft"><span class="en">After years of studying skincare because of my own skin problems, I started Facebook, Instagram and X pages that explained skin and skincare as a comic, because most pages at the time were formal and hard to follow. I drew every character by hand on paper and finished them in Photoshop. It taught me how to turn complex information into something non-experts can follow. The project is no longer active.</span><span class="th">ผมศึกษาเรื่องสกินแคร์มาหลายปีจากปัญหาผิวของตัวเอง จึงสร้างเพจบน Facebook, Instagram และ X ที่เล่าเรื่องผิวและสกินแคร์เป็นการ์ตูน เพราะเพจส่วนใหญ่ในช่วงนั้นใช้เนื้อหาแบบทางการและเข้าใจยาก ตัวการ์ตูนทั้งหมดผมวาดเองบนกระดาษ แล้วทำต่อใน Photoshop <span class="nb">โปรเจกต์</span>นี้ฝึกให้ผมเปลี่ยนข้อมูลที่<span class="nb">ซับซ้อน</span>ให้<span class="nb">คนทั่วไป</span>เข้าใจได้ง่าย ปัจจุบันโปรเจกต์นี้หยุดไปแล้ว</span></p>
+  </div>
+  <img src="sk-p-dome.webp" alt="Three hand-drawn characters looking at skincare products under a glass dome" width="960" height="1200" loading="lazy">
+</div><div class="wrap">
+  <div class="strip" role="list" aria-label="More posts from the comic pages">
+    <a role="listitem" href="sk-p-cover.webp" target="_blank" rel="noopener"><img src="sk-p-cover.webp" alt="First post: the three characters and their skincare world" width="960" height="1200" loading="lazy"></a>
+    <a role="listitem" href="sk-p-alone.webp" target="_blank" rel="noopener"><img src="sk-p-alone.webp" alt="Post: you are not alone in dealing with acne" width="1194" height="1357" loading="lazy"></a>
+    <a role="listitem" href="sk-p-barrier.webp" target="_blank" rel="noopener"><img src="sk-p-barrier.webp" alt="Post: care for your skin barrier" width="960" height="1200" loading="lazy"></a>
+    <a role="listitem" href="sk-p-acne.webp" target="_blank" rel="noopener"><img src="sk-p-acne.webp" alt="Wide comic panel: the characters armed with skincare facing acne monsters" width="1400" height="788" loading="lazy"></a>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--pink);color:var(--dark)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:end}
+.contact h2{font-size:clamp(36px,5vw,64px)}
+.contact h2 em{color:var(--dark)}
+.contact p{margin:14px 0 0}
+.contact .btn{background:var(--dark);color:var(--paper);border-color:var(--dark)}
+.contact .btn.ghost{background:transparent;color:var(--dark);border-color:var(--dark)}
+.contact :focus-visible{outline-color:var(--dark)}
+@media (max-width:760px){.contact .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band contact" id="contact"><div class="wrap">
+  <div>
+    <h2><span class="en">Let's <em>talk</em>.</span><span class="th"><em>คุยกัน</em>ได้เลยครับ</span></h2>
+    <p><span class="en">Email</span><span class="th">อีเมล</span> <b>warin8674@gmail.com</b> · <span class="en">Phone</span><span class="th">โทร</span> <b style="white-space:nowrap">098 725 8674</b></p>
+    <p class="reloc"><i></i><span class="en">Open to relocating to Bangkok</span><span class="th">พร้อมย้ายมาทำงานที่<span class="nb">กรุงเทพฯ</span></span></p>
+  </div>
+  <div class="cta">
+    <a class="btn" href="mailto:warin8674@gmail.com"><span class="en">Email me</span><span class="th">ส่งอีเมล</span></a>
+  </div>
+</div></section>
+</main>
+
+<style>
+.case{display:none;padding-block:clamp(24px,4vw,48px) clamp(56px,7vw,96px)}
+.case.on{display:block}
+body.reading #home{display:none}
+.case h1:focus{outline:none}
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:700;text-decoration:none;color:var(--soft)}
+.back:hover{color:var(--ink)}
+.sheet{position:relative;background:var(--paper);color:var(--dark);border-radius:4px 20px 20px 20px;padding:clamp(24px,5vw,64px);margin-top:34px}
+.sheet::before{content:"";position:absolute;left:0;top:-20px;width:180px;height:22px;background:inherit;border-radius:12px 12px 0 0}
+.sheet.p2{background:#f6e3d9}.sheet.p3{background:#e4ece6}
+.sheet .tag{color:var(--dsoft)}
+.sheet h1{font-size:clamp(32px,4.4vw,54px);margin:14px 0 0;max-width:20ch}
+.sheet .lede{font-size:clamp(17px,1.6vw,20px);margin:18px 0 clamp(28px,4vw,44px);color:#4a4541;max-width:56ch}
+.step{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:clamp(16px,4vw,48px);padding-block:clamp(22px,3vw,32px);border-top:1px solid var(--dline)}
+.step>h2{font-family:"Instrument Sans",sans-serif;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--dsoft);padding-top:4px}
+.step ul{margin:0;padding-left:1.15em}
+.step li{margin-bottom:8px;max-width:66ch}
+.step li b{font-weight:650}
+.ins{display:grid;gap:10px;margin:0;padding:0!important;list-style:none}
+.ins li{background:rgba(255,255,255,.7);border-left:3px solid var(--pink);border-radius:4px 10px 10px 4px;padding:13px 16px;max-width:none;margin:0}
+.out{font-family:var(--disp);font-size:clamp(20px,2vw,25px);line-height:1.35;font-weight:500;max-width:44ch}
+.note{font-size:14px;color:var(--dsoft);margin-top:10px;padding:10px 14px;border:1px dashed var(--dline);border-radius:10px;max-width:60ch}
+@media (max-width:700px){.step{grid-template-columns:1fr;gap:8px}}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0 0 clamp(28px,4vw,40px)}
+.flow div{position:relative;padding:16px 22px 16px 16px;background:#fff;border:1px solid var(--dline);border-radius:12px;margin-right:16px}
+.flow div:not(:last-child)::after{content:"";position:absolute;right:-17px;top:50%;width:16px;height:2px;background:var(--dark)}
+.flow div:not(:last-child)::before{content:"";position:absolute;right:-18px;top:calc(50% - 5px);border:6px solid transparent;border-left-color:var(--dark);border-right:0}
+.flow b{display:block;font-family:var(--disp);font-size:18px;margin-bottom:4px}
+.flow span{font-size:14px;color:var(--dsoft);line-height:1.45;display:block}
+.flow b span{font-size:inherit;color:inherit!important;line-height:inherit}
+.flow div.key{background:var(--dark);color:var(--paper);border-color:var(--dark)}
+.flow div.key span{color:#cfcac2}
+@media (max-width:760px){.flow{grid-template-columns:1fr;gap:16px}.flow div{margin-right:0}.flow div:not(:last-child)::after{right:auto;left:28px;top:auto;bottom:-17px;width:2px;height:16px}.flow div:not(:last-child)::before{right:auto;left:23px;top:auto;bottom:-18px;border:6px solid transparent;border-top-color:var(--dark);border-bottom:0}}
+.tl{list-style:none;margin:0;padding:0!important;position:relative;display:grid;gap:22px}
+.tl li:not(:last-child)::before{content:"";position:absolute;left:21px;top:44px;bottom:-22px;width:2px;background:var(--dline)}
+.tl li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;margin:0;max-width:none;position:relative}
+.tl-n{width:44px;height:44px;border-radius:50%;background:var(--dark);color:var(--paper);display:grid;place-items:center;box-shadow:0 0 0 5px #e4ece6}
+.tl li:last-child .tl-n{background:var(--pink);color:var(--dark)}
+.tl small{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--dsoft);margin-bottom:2px}
+.tl b{display:block;font-family:var(--disp);font-size:clamp(18px,1.7vw,21px);font-weight:500;line-height:1.3}
+.tl p{margin:4px 0 0;color:#4a4541;max-width:58ch}
+.bars{display:grid;gap:14px;max-width:560px;margin-top:6px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 4.5em;gap:6px 14px;align-items:center}
+.bar strong{grid-row:span 2;font-family:var(--disp);font-size:28px;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar .t{height:12px;background:rgba(0,0,0,.08);border-radius:6px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--dark);border-radius:6px}
+.rank{counter-reset:r;list-style:none;margin:8px 0 0;padding:0!important;display:grid;gap:8px;max-width:420px}
+.rank li{counter-increment:r;display:grid;grid-template-columns:36px minmax(0,1fr);align-items:center;gap:12px;background:#fff;border:1px solid var(--dline);border-radius:10px;padding:10px 14px;margin:0}
+.rank li::before{content:counter(r);width:28px;height:28px;border-radius:50%;background:var(--dark);color:var(--paper);display:grid;place-items:center;font-weight:700;font-size:14px}
+.case-pic{margin:0 0 clamp(28px,4vw,40px);border-radius:14px;overflow:hidden;background:#fff}
+.next{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:28px}
+</style>
+
+<article class="case wrap" id="case-kids" aria-labelledby="kids-h">
+  <a class="back" href="#work"><span class="en">← All case files</span><span class="th">← แฟ้มทั้งหมด</span></a>
+  <div class="sheet">
+    <span class="tag"><span class="en">Case file · Product development · Consumer research · Project Lead</span><span class="th">แฟ้มกรณีศึกษา · พัฒนา<span class="nb">ผลิตภัณฑ์</span> · วิจัยผู้บริโภค · Project Lead</span></span>
+    <h1 id="kids-h"><span class="en">I.M.M.U 1 for Kids: from a customer question to a premium kids' product</span><span class="th">I.M.M.U 1 for Kids: จาก<span class="nb">คำถาม</span>ของ<span class="nb">ลูกค้า</span> สู่<span class="nb">ผลิตภัณฑ์</span><span class="nb">พรีเมียม</span> สำหรับเด็ก</span></h1>
+    <p class="lede"><span class="en">A request from existing customers became a research-backed kids' supplement, from the first insight through launch preparation.</span><span class="th">คำขอจาก<span class="nb">ลูกค้า</span>เดิม กลายเป็น<span class="nb">ผลิตภัณฑ์เสริมอาหาร</span>สำหรับเด็กที่มี<span class="nb">งานวิจัย</span>รองรับ ตั้งแต่<span class="nb">อินไซต์</span>แรกจนถึงการเตรียม<span class="nb">เปิดตัว</span></span></p>
+    <div class="flow" role="img" aria-label="Customer request, then research, then insight, then decision">
+      <div><b><span class="en">Customer request</span><span class="th">คำขอของ<span class="nb">ลูกค้า</span></span></b><span><span class="en">Adult-formula customers ask for a kids' version</span><span class="th"><span class="nb">ลูกค้า</span>สูตรผู้ใหญ่ถามหาสูตรสำหรับเด็ก</span></span></div>
+      <div><b><span class="en">Research</span><span class="th"><span class="nb">การวิจัย</span></span></b><span><span class="en">Desk research, interviews, competitor and review analysis, packaging survey</span><span class="th">Desk Research <span class="nb">สัมภาษณ์</span> <span class="nb">วิเคราะห์</span>คู่แข่งและรีวิว แบบสำรวจ<span class="nb">บรรจุภัณฑ์</span></span></span></div>
+      <div><b><span class="en">Insight</span><span class="th"><span class="nb">อินไซต์</span></span></b><span><span class="en">Parents worry most about frequent illness, and taste decides whether kids take it</span><span class="th">ผู้ปกครองกังวลเรื่องลูกป่วยบ่อยที่สุด และรสชาติเป็นตัวตัดสินว่าเด็กจะยอมทานไหม</span></span></div>
+      <div class="key"><b><span class="en">Decision</span><span class="th">การ<span class="nb">ตัดสินใจ</span></span></b><span><span class="en">Premium, research-backed positioning, the best-scoring formula, the most-voted colours</span><span class="th">วาง<span class="nb">ตำแหน่ง</span><span class="nb">พรีเมียม</span>ที่มี<span class="nb">งานวิจัย</span>รองรับ สูตรที่ได้คะแนนสูงสุด และคู่สีที่ได้รับโหวตมากที่สุด</span></span></div>
+    </div>
+    <section class="step"><h2><span class="en">Context</span><span class="th">บริบท</span></h2><div><p><span class="en">Customers who bought I.M.M.U 1, the adult formula, started asking for a version for children because their kids got sick often. The product is a gummy supplement for children.</span><span class="th"><span class="nb">ลูกค้า</span>ที่ซื้อ I.M.M.U 1 สูตรผู้ใหญ่ เริ่มถามหาสูตรสำหรับเด็ก เพราะลูกป่วยบ่อย <span class="nb">ผลิตภัณฑ์</span>เป็น<span class="nb">ผลิตภัณฑ์เสริมอาหาร</span>สำหรับเด็กแบบกัมมี่</span></p></div></section>
+    <section class="step"><h2><span class="en">Research</span><span class="th"><span class="nb">การวิจัย</span></span></h2><div><ul>
+      <li><span class="en"><b>Desk research</b> on respiratory illness in children, using Ministry of Public Health data</span><span class="th"><b>Desk Research</b> ข้อมูลโรค<span class="nb">ทางเดินหายใจ</span>ในเด็กจาก<span class="nb">กระทรวงสาธารณสุข</span></span></li>
+      <li><span class="en"><b>Phone interviews</b> with existing customers who have children</span><span class="th"><b><span class="nb">สัมภาษณ์</span>ทางโทรศัพท์</b> กับ<span class="nb">ลูกค้า</span>เดิมที่มีบุตร</span></li>
+      <li><span class="en"><b>Competitor analysis</b> of products in Thailand and abroad, to find a product position</span><span class="th"><b><span class="nb">วิเคราะห์</span>คู่แข่ง</b> ทั้งในไทยและต่าง<span class="nb">ประเทศ</span> เพื่อหา<span class="nb">ตำแหน่ง</span>ของ<span class="nb">ผลิตภัณฑ์</span></span></li>
+      <li><span class="en"><b>Review analysis</b>: reading and analysing customer comments on competing brands</span><span class="th"><b><span class="nb">วิเคราะห์</span>รีวิว</b>: อ่านและ<span class="nb">วิเคราะห์</span><span class="nb">คอมเมนต์</span>ของ<span class="nb">ลูกค้า</span>แบรนด์คู่แข่ง</span></li>
+      <li><span class="en"><b>Packaging survey</b> on colour pairings</span><span class="th"><b>แบบสำรวจ<span class="nb">บรรจุภัณฑ์</span></b> เรื่องคู่สี</span></li>
+    </ul></div></section>
+    <section class="step"><h2><span class="en">Insights</span><span class="th"><span class="nb">อินไซต์</span></span></h2><div><ul class="ins">
+      <li><span class="en">Parents of children aged 4–12 worry most about their child getting sick often.</span><span class="th">ผู้ปกครองที่มีลูกอายุ 4–12 ปี กังวลเรื่องลูกป่วยบ่อยมากที่สุด</span></li>
+      <li><span class="en">Parents care about taste, because a child who likes it takes it without being forced.</span><span class="th">ผู้ปกครองให้ความสำคัญกับรสชาติ เพราะถ้าเด็กชอบ เด็กจะทานเองโดยไม่ต้องบังคับ</span></li>
+      <li><span class="en">The chosen ingredients put the product in the premium segment. The difference: trademarked ingredients with immune-support research behind them, combined so they support each other, which the other brands did not offer.</span><span class="th">ส่วนผสมที่เลือกทำให้สินค้าอยู่ในกลุ่ม<span class="nb">พรีเมียม</span> จุดต่างคือส่วนผสมที่เป็น<span class="nb">เครื่องหมายการค้า</span>และมี<span class="nb">งานวิจัย</span>ด้าน<span class="nb">ภูมิคุ้มกัน</span>รองรับ และส่งเสริมการทำงานของกันและกัน ซึ่งแบรนด์อื่นไม่มี</span></li>
+      <li><span class="en">Parents choose more on brand trust and word of mouth than on the details of each ingredient.</span><span class="th"><span class="nb">ผู้ปกครอง</span>เลือกจาก<span class="nb">ความเชื่อถือ</span>ในแบรนด์และ<span class="nb">การบอกต่อ</span> มากกว่ารายละเอียดของ<span class="nb">ส่วนผสม</span>แต่ละตัว</span></li>
+    </ul></div></section>
+    <section class="step"><h2><span class="en">Action</span><span class="th">การลงมือทำ</span></h2><div><ul>
+      <li><span class="en">Positioned the product as a <b>premium, research-backed</b> kids' supplement.</span><span class="th">วาง<span class="nb">ตำแหน่ง</span>เป็น<span class="nb">ผลิตภัณฑ์เสริมอาหาร</span>สำหรับเด็ก<b>ระดับ<span class="nb">พรีเมียม</span>ที่มี<span class="nb">งานวิจัย</span>รองรับ</b></span></li>
+      <li><span class="en">Ran a <b>blind sensory test</b> of 4 formulas with 12 testers, scoring taste, smell and texture. I analysed the results in Excel and chose the formula with the highest total score.</span><span class="th">ทำ<b>การทดสอบ<span class="nb">ประสาทสัมผัส</span>แบบ Blind Test</b> 4 สูตร กับผู้ทดสอบ 12 คน ให้คะแนนรสชาติ กลิ่น และเนื้อสัมผัส <span class="nb">วิเคราะห์</span>ผลใน Excel แล้วเลือกสูตรที่ได้คะแนนรวมสูงสุด</span></li>
+      <li><span class="en">Used the colour pairing that got the most votes in the survey on the real packaging.</span><span class="th">ใช้คู่สีที่ได้รับโหวตมากที่สุดในแบบสำรวจกับ<span class="nb">บรรจุภัณฑ์</span>จริง</span></li>
+    </ul></div></section>
+    <section class="step"><h2><span class="en">Outcome</span><span class="th">ผลลัพธ์</span></h2><div><p class="out"><span class="en">Co-developed with Prince of Songkla University. I owned the work from the insight stage through launch preparation, and led the grant team that won NIA funding for the product (2026).</span><span class="th">ร่วมพัฒนากับ<span class="nb">มหาวิทยาลัยสงขลานครินทร์</span> ผมดูแลตั้งแต่ขั้น<span class="nb">อินไซต์</span>จนถึงการเตรียม<span class="nb">เปิดตัว</span> และนำทีมขอทุนจน<span class="nb">ผลิตภัณฑ์</span>ได้รับทุน NIA (2569)</span></p></div></section>
+    <section class="step"><h2><span class="en">What I learned</span><span class="th">สิ่งที่ผมได้เรียนรู้</span></h2><div><ul>
+      <li><span class="en">I expected parents to weigh ingredients most, so this finding changed how I saw the brand's role. Some popular ingredients sell well with limited research behind them, but I still kept the formula natural and research-backed, because that is what protects parents' trust.</span><span class="th">ผมคาดว่า<span class="nb">ผู้ปกครอง</span>จะให้น้ำหนักกับ<span class="nb">ส่วนผสม</span>มากที่สุด <span class="nb">ข้อค้นพบ</span>นี้จึงเปลี่ยนมุมมองของผมต่อบทบาทของแบรนด์ แม้<span class="nb">ส่วนผสม</span>บางตัวที่ขายดีจะมี<span class="nb">งานวิจัย</span>รองรับไม่มาก ผมก็ยังเลือก<span class="nb">ส่วนผสม</span>ที่เป็น<span class="nb">ธรรมชาติ</span>และมี<span class="nb">งานวิจัย</span>รองรับ เพราะเป็นสิ่งที่รักษา<span class="nb">ความเชื่อใจ</span>ของ<span class="nb">ผู้ปกครอง</span></span></li>
+      <li><span class="en">Some parents thought our calls were a scam. For customers who had bought through LINE or Facebook, I switched to chat, which worked better.</span><span class="th"><span class="nb">ผู้ปกครอง</span>บางคนคิดว่าเราเป็น<span class="nb">มิจฉาชีพ</span>ตอนโทรไป สำหรับลูกค้าที่ซื้อผ่าน LINE หรือ Facebook ผมจึงเปลี่ยนไปทักแชทแทน ซึ่งได้ผลดีกว่า</span></li>
+      <li><span class="en">Next time, I would use an incentivised survey to reach more parents, then choose a smaller group for in-depth conversations, which give richer insight than a questionnaire.</span><span class="th">ถ้าทำใหม่ ผมจะใช้<span class="nb">แบบสอบถาม</span>ที่มี<span class="nb">ของตอบแทน</span>เพื่อเข้าถึง<span class="nb">ผู้ปกครอง</span>ให้มากขึ้น แล้วคัดคนส่วนหนึ่งมาคุย<span class="nb">เชิงลึก</span> เพราะการพูดคุยได้<span class="nb">อินไซต์</span>มากกว่า<span class="nb">แบบสอบถาม</span></span></li>
+    </ul></div></section>
+  </div>
+  <div class="next"><a class="back" href="#work"><span class="en">← All case files</span><span class="th">← แฟ้มทั้งหมด</span></a><a class="back" href="#case-immu"><span class="en">Next: I.M.M.U 1 →</span><span class="th">ถัดไป: I.M.M.U 1 →</span></a></div>
+</article>
+
+<article class="case wrap" id="case-immu" aria-labelledby="immu-h">
+  <a class="back" href="#work"><span class="en">← All case files</span><span class="th">← แฟ้มทั้งหมด</span></a>
+  <div class="sheet p2">
+    <span class="tag"><span class="en">Case file · Customer survey · Purchase drivers</span><span class="th">แฟ้มกรณีศึกษา · แบบสำรวจ<span class="nb">ลูกค้า</span> · ปัจจัยการซื้อ</span></span>
+    <h1 id="immu-h"><span class="en">I.M.M.U 1: what drives purchase decisions</span><span class="th">I.M.M.U 1: อะไรทำให้ <span class="nb">ลูกค้า</span><span class="nb">ตัดสินใจ</span>ซื้อ</span></h1>
+    <p class="lede"><span class="en">A customer survey run with the marketing team showed why people buy, and shaped how we talked to new customers.</span><span class="th">แบบสำรวจ<span class="nb">ลูกค้า</span>ที่ทำร่วมกับทีมการตลาด แสดงให้เห็นว่าทำไม<span class="nb">ลูกค้า</span>ถึงซื้อ และช่วยกำหนดวิธีสื่อสารกับ<span class="nb">ลูกค้า</span>ใหม่</span></p>
+    <figure class="case-pic" style="padding:clamp(12px,2.5vw,28px)"><img src="immu1.webp" style="display:block;width:100%;max-width:600px;margin:0 auto" alt="Three team members holding a certificate behind I.M.M.U 1 packaging, a tin and a pouch, with its ingredients" loading="lazy"></figure>
+    <section class="step"><h2><span class="en">Context</span><span class="th">บริบท</span></h2><div><p><span class="en">We surveyed about 50 I.M.M.U 1 customers together with the marketing team.</span><span class="th">สำรวจ<span class="nb">ลูกค้า</span> I.M.M.U 1 ราว 50 คน ร่วมกับทีมการตลาด</span></p></div></section>
+    <section class="step"><h2><span class="en">My role</span><span class="th">บทบาทของผม</span></h2><div><p><span class="en">I designed the survey questions and helped collect responses together with the marketing team.</span><span class="th">ผมออกแบบคำถามใน<span class="nb">แบบสำรวจ</span> และช่วยเก็บข้อมูลร่วมกับทีม<span class="nb">การตลาด</span></span></p></div></section>
+    <section class="step"><h2><span class="en">Insights</span><span class="th"><span class="nb">อินไซต์</span></span></h2><div>
+      <ul class="ins"><li><span class="en">Customers from working age to older adults are more concerned about their health because of the weather and germs, and focus on prevention before they get sick.</span><span class="th"><span class="nb">ลูกค้า</span>ตั้งแต่วัยทำงานถึง<span class="nb">ผู้สูงอายุ</span> กังวลเรื่องสุขภาพมากขึ้นจาก<span class="nb">สภาพอากาศ</span>และเชื้อโรค และเน้นป้องกันก่อนป่วย</span></li></ul>
+      <p style="margin:18px 0 0;font-weight:650"><span class="en">Purchase drivers, in order of importance</span><span class="th">ปัจจัยการเลือกซื้อ เรียงตามความสำคัญ</span></p>
+      <ol class="rank"><li><span class="en">Brand credibility</span><span class="th">ความน่าเชื่อถือของแบรนด์</span></li><li><span class="en">Price</span><span class="th">ราคา</span></li></ol>
+    </div></section>
+    <section class="step"><h2><span class="en">Action</span><span class="th">การลงมือทำ</span></h2><div><p><span class="en">Used the insights to set the content of our videos so they spoke to the target group.</span><span class="th">นำ<span class="nb">อินไซต์</span>ไปกำหนดเนื้อหาวิดีโอ ให้ตรงกับ<span class="nb">กลุ่มเป้าหมาย</span></span></p></div></section>
+    <section class="step"><h2><span class="en">Follow-up</span><span class="th">การติดตามผล</span></h2><div>
+      <p><span class="en">Followed up with customers 3 months after they started taking the product. Customers with allergies reported fewer cold-like symptoms, such as a stuffy or runny nose. We used this real feedback when talking to new customers.</span><span class="th">ติดตามผล<span class="nb">ลูกค้า</span> 3 เดือนหลังเริ่มทาน <span class="nb">ลูกค้า</span>ที่เป็นภูมิแพ้รายงานว่ามีอาการคล้ายหวัด เช่น คัดจมูก น้ำมูกไหล น้อยลง เราใช้ข้อมูลจริงนี้ในการสื่อสารกับ<span class="nb">ลูกค้า</span>ใหม่</span></p>
+      <p class="note"><span class="en">Customer-reported feedback, not a clinical result. The product is a dietary supplement and is not intended to treat or prevent disease.</span><span class="th">เป็นข้อมูลที่<span class="nb">ลูกค้า</span>แจ้งเอง (customer-reported) ไม่ใช่ผลทางคลินิก <span class="nb">ผลิตภัณฑ์</span>นี้เป็น<span class="nb">ผลิตภัณฑ์เสริมอาหาร</span> ไม่ได้มีไว้เพื่อรักษาหรือป้องกันโรค</span></p>
+    </div></section>
+    <section class="step"><h2><span class="en">Outcome</span><span class="th">ผลลัพธ์</span></h2><div><p class="out"><span class="en">Co-developed with Chulalongkorn University and now on sale. I trained 8 sales staff on the product.</span><span class="th">ร่วมพัฒนากับ<span class="nb">จุฬาลงกรณ์มหาวิทยาลัย</span> และวางจำหน่ายแล้ว ผมอบรมทีมขาย 8 คนเรื่อง<span class="nb">ผลิตภัณฑ์</span></span></p></div></section>
+    <section class="step"><h2><span class="en">What I learned</span><span class="th">สิ่งที่ผมได้เรียนรู้</span></h2><div><ul>
+      <li><span class="en">Good questions are built for how the answers will be used. For the 3-month follow-up, I learned to first ask about the problem a customer had, then ask whether that same problem improved. Only then can the result be used.</span><span class="th">คำถามที่ดีต้องออกแบบจากวิธีที่จะนำคำตอบไปใช้ ในการ<span class="nb">ติดตามผล</span> 3 เดือน ผมได้เรียนรู้ว่าต้องถามถึงปัญหาที่ลูกค้าเจอก่อน แล้วค่อยถามว่าปัญหานั้นดีขึ้นหรือไม่ ผลจึงนำไปใช้ได้จริง</span></li>
+      <li><span class="en">Yes/no questions were the least useful, because they left no room for customers to explain. Open-ended questions gave more to work with.</span><span class="th">คำถามแบบตอบใช่หรือไม่ใช่มีประโยชน์น้อยที่สุด เพราะลูกค้าไม่มีโอกาสอธิบาย คำถาม<span class="nb">ปลายเปิด</span>ให้ข้อมูลที่นำไปใช้ได้มากกว่า</span></li>
+      <li><span class="en">Knowing that customers choose on brand credibility made product quality and safety even more important to me, because that is what the brand's trust rests on.</span><span class="th">การรู้ว่าลูกค้าเลือกจาก<span class="nb">ความน่าเชื่อถือ</span>ของแบรนด์ ทำให้คุณภาพและ<span class="nb">ความปลอดภัย</span>ของ<span class="nb">ผลิตภัณฑ์</span>สำคัญยิ่งขึ้นสำหรับผม เพราะ<span class="nb">ความเชื่อถือ</span>ของแบรนด์ตั้งอยู่บนสิ่งนี้</span></li>
+    </ul></div></section>
+  </div>
+  <div class="next"><a class="back" href="#case-kids">← I.M.M.U 1 for Kids</a><a class="back" href="#case-amdoctor"><span class="en">Next: Health Me AmDoctor →</span><span class="th">ถัดไป: Health Me AmDoctor →</span></a></div>
+</article>
+
+<article class="case wrap" id="case-amdoctor" aria-labelledby="amd-h">
+  <a class="back" href="#work"><span class="en">← All case files</span><span class="th">← แฟ้มทั้งหมด</span></a>
+  <div class="sheet p3">
+    <span class="tag"><span class="en">Case file · Digital health · Patient research · UX</span><span class="th">แฟ้มกรณีศึกษา · <span class="nb">สุขภาพดิจิทัล</span> · วิจัยผู้ป่วย · UX</span></span>
+    <h1 id="amd-h"><span class="en">Health Me AmDoctor: designing around patient anxiety</span><span class="th">Health Me AmDoctor: ออกแบบจาก <span class="nb">ความกังวล</span>ของผู้ป่วย</span></h1>
+    <p class="lede"><span class="en">An AI symptom-screening system, field-tested in 4 hospitals with 200+ participants.</span><span class="th">ระบบคัดกรองอาการด้วย AI ทดสอบ<span class="nb">ภาคสนาม</span>ใน 4 <span class="nb">โรงพยาบาล</span> กับผู้เข้าร่วมกว่า 200 คน</span></p>
+    <section class="step"><h2><span class="en">Goal</span><span class="th">เป้าหมาย</span></h2><div><p class="out" style="margin:0"><span class="en">Reduce physician workload for non-urgent cases.</span><span class="th">ลดภาระงานแพทย์ในกรณีที่ไม่<span class="nb">เร่งด่วน</span></span></p></div></section>
+    <section class="step"><h2><span class="en">My role, step by step</span><span class="th">บทบาทของผม ทีละขั้น</span></h2><div>
+      <ol class="tl">
+        <li><span class="tl-n"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4z"/><path d="M14 15v1a2 2 0 0 0 2 2h3l2 2v-2"/></svg></span><div><small>01</small><b><span class="en">Understand the problem &amp; research</span><span class="th">เข้าใจปัญหาและวิจัย</span></b><p><span class="en">Talked with doctors and the team to understand the problem and possible solutions.</span><span class="th">พูดคุยกับแพทย์และทีม เพื่อเข้าใจปัญหาและแนวทางแก้ไข</span></p></div></li>
+        <li><span class="tl-n"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 8h6M7 11h10"/></svg></span><div><small>02</small><b><span class="en">UX/UI design &amp; mockups</span><span class="th">ออกแบบ UX/UI และ Mockup</span></b><p><span class="en">Designed the screens in Figma and presented the concept.</span><span class="th">ออกแบบหน้าจอใน Figma และ<span class="nb">นำเสนอ</span><span class="nb">แนวคิด</span></span></p></div></li>
+        <li><span class="tl-n"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3 3-5 6-5s6 2 6 5"/><path d="M16 4.5a3 3 0 0 1 0 6M18 14c2 .6 3 2.4 3 5"/></svg></span><div><small>03</small><b><span class="en">Gather feedback &amp; usability testing</span><span class="th">เก็บ<span class="nb">ความคิดเห็น</span>และทดสอบ<span class="nb">การใช้งาน</span></span></b><p><span class="en">Had nurses and patients try the mockups, then collected their feedback.</span><span class="th">ให้พยาบาลและผู้ป่วยทดลองใช้ Mockup แล้วเก็บ<span class="nb">ความคิดเห็น</span></span></p></div></li>
+        <li><span class="tl-n"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.5 6h7M7.3 8.2l3.5 7.6M16.7 8.2l-3.5 7.6"/></svg></span><div><small>04</small><b><span class="en">Coordinate development</span><span class="th"><span class="nb">ประสาน</span>งานการพัฒนา</span></b><p><span class="en">Aligned system requirements, timeline and budget between the developers and the cloud team.</span><span class="th"><span class="nb">ประสาน</span>ความต้องการของระบบ ไทม์ไลน์ และ<span class="nb">งบประมาณ</span> ระหว่าง<span class="nb">นักพัฒนา</span>และทีม Cloud</span></p></div></li>
+        <li><span class="tl-n"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></span><div><small>05</small><b><span class="en">Launch &amp; field testing</span><span class="th">เปิดใช้งานและทดสอบ<span class="nb">ภาคสนาม</span></span></b><p><span class="en">Coordinated testing in 4 hospitals and collected surveys from 194 respondents.</span><span class="th"><span class="nb">ประสาน</span>การทดสอบใน 4 <span class="nb">โรงพยาบาล</span> และเก็บ<span class="nb">แบบสำรวจ</span>จากผู้ตอบ 194 คน</span></p></div></li>
+      </ol>
+    </div></section>
+    <section class="step"><h2><span class="en">Research</span><span class="th"><span class="nb">การวิจัย</span></span></h2><div><p><span class="en">Interviews with patients, nurses and physical therapists.</span><span class="th"><span class="nb">สัมภาษณ์</span>ผู้ป่วย พยาบาล และนัก<span class="nb">กายภาพบำบัด</span></span></p></div></section>
+    <section class="step"><h2><span class="en">Insights</span><span class="th"><span class="nb">อินไซต์</span></span></h2><div>
+      <p style="font-weight:650;margin-bottom:10px"><span class="en">Pain points before seeing a doctor</span><span class="th">Pain Point ก่อนพบแพทย์</span></p>
+      <ul class="ins">
+        <li><span class="en">Patients don't know how to care for themselves correctly, so they go by beliefs and feelings.</span><span class="th">ผู้ป่วยไม่รู้วิธีดูแลตัวเองที่ถูกต้อง จึงใช้<span class="nb">ความเชื่อ</span>และ<span class="nb">ความรู้สึก</span></span></li>
+        <li><span class="en">They don't know what they might be at risk of, which makes them more anxious.</span><span class="th">ไม่รู้ว่าตัวเองเสี่ยงเป็นอะไร ทำให้กังวลมากขึ้น</span></li>
+        <li><span class="en">They have to wait a long time in the queue at hospitals and clinics.</span><span class="th">ต้องรอคิวที่<span class="nb">โรงพยาบาล</span>หรือคลินิกนาน</span></li>
+      </ul>
+    </div></section>
+    <section class="step"><h2><span class="en">Action</span><span class="th">การลงมือทำ</span></h2><div>
+      <p><span class="en">Designed the system to feel like chatting with a doctor: it screens symptoms, recommends self-care at home, and says how long to wait before seeing a doctor if things don't improve.</span><span class="th">ออกแบบระบบให้รู้สึกเหมือนคุยกับแพทย์ผ่านแชท คัดกรองอาการเบื้องต้น แนะนำการดูแลตัวเองที่บ้าน และบอกว่าถ้าอาการไม่ดีขึ้นภายในเวลาเท่าไร ควรมาพบแพทย์</span></p>
+      <p style="font-weight:650;margin:18px 0 10px"><span class="en">Patient journey</span><span class="th"><span class="nb">เส้นทาง</span>ของผู้ป่วย (Patient Journey)</span></p>
+      <div class="flow" role="img" aria-label="Patient journey: symptom input, confirmation, AI analysis, follow-up services" style="margin-bottom:0">
+        <div><b><span class="en">Symptom input</span><span class="th">แจ้งอาการ</span></b><span><span class="en">Text, images, audio or video</span><span class="th">ข้อความ ภาพ เสียง หรือวิดีโอ</span></span></div>
+        <div><b><span class="en">Confirmation</span><span class="th">ยืนยันข้อมูล</span></b><span><span class="en">The patient checks what they entered</span><span class="th">ผู้ป่วยตรวจสอบข้อมูลที่กรอก</span></span></div>
+        <div><b><span class="en">AI analysis</span><span class="th">AI <span class="nb">วิเคราะห์</span></span></b><span><span class="en">Screening and self-care advice</span><span class="th">คัดกรองและแนะนำการดูแลตัวเอง</span></span></div>
+        <div class="key"><b><span class="en">Follow-up services</span><span class="th">บริการติดตามผล</span></b><span><span class="en">When to see a doctor if it doesn't improve</span><span class="th">บอกว่าควรพบแพทย์เมื่อไร ถ้าอาการไม่ดีขึ้น</span></span></div>
+      </div>
+    </div></section>
+    <section class="step"><h2><span class="en">Outcome</span><span class="th">ผลลัพธ์</span></h2><div>
+      <p class="out"><span class="en">Launched for real use with about 250 users.</span><span class="th">เปิดใช้งานจริง มีผู้ใช้ราว 250 คน</span></p>
+      <p style="font-weight:650;margin:22px 0 4px"><span class="en">Survey of 194 respondents: share rating 4 or 5 out of 5</span><span class="th"><span class="nb">แบบสำรวจ</span>ผู้ตอบ 194 คน: สัดส่วนที่ให้คะแนน 4–5 จาก 5</span></p>
+      <div class="bars">
+        <div class="bar"><span><span class="en">Ease of use</span><span class="th">ความง่ายใน<span class="nb">การใช้งาน</span></span></span><strong>89.2%</strong><div class="t"><i style="width:89.2%"></i></div></div>
+        <div class="bar"><span><span class="en">Usefulness</span><span class="th">ความมีประโยชน์</span></span><strong>91.2%</strong><div class="t"><i style="width:91.2%"></i></div></div>
+        <div class="bar"><span><span class="en">Clarity &amp; completeness of information</span><span class="th">ความชัดเจนและ<span class="nb">ครบถ้วน</span>ของข้อมูล</span></span><strong>84.5%</strong><div class="t"><i style="width:84.5%"></i></div></div>
+        <div class="bar"><span><span class="en">Perceived accuracy of advice (user-rated)</span><span class="th">ความถูกต้องของ<span class="nb">คำแนะนำ</span> (ตามการ<span class="nb">ประเมิน</span>ของผู้ใช้)</span></span><strong>86.1%</strong><div class="t"><i style="width:86.1%"></i></div></div>
+      </div>
+      <p class="note"><span class="en">User ratings from field survey; not a clinical accuracy measure.</span><span class="th">คะแนนจากผู้ใช้ใน<span class="nb">แบบสำรวจ</span><span class="nb">ภาคสนาม</span> ไม่ใช่การวัดความแม่นยำทางคลินิก</span></p>
+    </div></section>
+    <section class="step"><h2><span class="en">What I learned</span><span class="th">สิ่งที่ผมได้เรียนรู้</span></h2><div><ul>
+      <li><span class="en">The most useful feedback came from nurses. Because they see so many different patients, they spotted issues that patients and our team had not.</span><span class="th">Feedback ที่มีประโยชน์ที่สุดมาจาก<span class="nb">พยาบาล</span> เพราะ<span class="nb">พยาบาล</span>พบผู้ป่วย<span class="nb">หลากหลาย</span> จึงเห็นปัญหาที่ทั้งผู้ป่วยและทีมเราไม่ได้คิดไว้</span></li>
+      <li><span class="en">Frontline staff see what patients do not say, from the complaints they hear to habits patients don't notice in themselves. Talking to them added insights that interviewing patients alone would have missed.</span><span class="th"><span class="nb">บุคลากร</span>หน้างานเห็นสิ่งที่ผู้ป่วยไม่ได้พูด ทั้งเรื่องที่ผู้ป่วยมาบ่นให้ฟัง และ<span class="nb">พฤติกรรม</span>ที่ผู้ป่วยเองไม่รู้ตัว การคุยกับ<span class="nb">พยาบาล</span>และ<span class="nb">นักกายภาพ</span>จึงให้<span class="nb">อินไซต์</span>ที่การ<span class="nb">สัมภาษณ์</span>ผู้ป่วยอย่างเดียวให้ไม่ได้</span></li>
+      <li><span class="en">Clarity and completeness scored lowest (84.5%). My next step would be to have physicians review the AI's answers, so its advice is improved with doctor-approved information.</span><span class="th"><span class="nb">ความชัดเจน</span>และ<span class="nb">ครบถ้วน</span>ของข้อมูลได้<span class="nb">คะแนน</span>ต่ำที่สุด (84.5%) ขั้นต่อไปที่ผมจะทำคือให้ทีมแพทย์ตรวจคำตอบของ AI เพื่อปรับ<span class="nb">คำแนะนำ</span>ด้วยข้อมูลที่แพทย์<span class="nb">รับรอง</span>แล้ว</span></li>
+    </ul></div></section>
+    <figure class="case-pic" style="margin-top:clamp(20px,3vw,32px);margin-bottom:0"><img src="hm-phones2.webp" alt="Health Me AmDoctor screens: home, choosing a doctor, splash screen" loading="lazy"></figure>
+  </div>
+  <div class="next"><a class="back" href="#case-immu">← I.M.M.U 1</a><a class="back" href="#work"><span class="en">All case files →</span><span class="th">แฟ้มทั้งหมด →</span></a></div>
+</article>
+
+<style>
+/* LIGHT  white page; paper, peach and sage files stay as they are */
+:root{color-scheme:light;--desk:#ffffff;--desk2:#f6f4f0;--ink:#18191c;--soft:#5f5a54;--line:#e6e1d8}
+.nav{background:rgba(255,255,255,.92)}
+h1 em,h2 em,.about .big em{color:#b8613d}
+.side h3 em{color:#b8613d!important}
+.contact h2 em{color:var(--dark)}
+.btn{background:var(--dark);color:#fff;border-color:var(--dark)}
+.lang button[aria-pressed=true]{background:var(--dark);color:#fff}
+.reloc i{background:#7fa08d}
+.file,.mind{box-shadow:0 10px 28px rgba(24,25,28,.07)}
+.file.p1,.file:not(.p2):not(.p3),.mind{border:1px solid var(--dline)}
+.side>img{box-shadow:0 14px 30px rgba(0,0,0,.16)}
+</style>
+<script>
+{
+const cases=[...document.querySelectorAll('.case')];
+const route=()=>{
+  const h=location.hash.slice(1);
+  const c=cases.find(x=>x.id===h);
+  cases.forEach(x=>x.classList.toggle('on',x===c));
+  document.body.classList.toggle('reading',!!c);
+  if(c){window.scrollTo(0,0);const t=c.querySelector('h1');t.setAttribute('tabindex','-1');t.focus({preventScroll:true})}
+  else if(h){const el=document.getElementById(h);if(el)el.scrollIntoView()}
+};
+window.addEventListener('hashchange',route);
+const btns=[...document.querySelectorAll('.lang button')];
+const setLang=l=>{document.documentElement.lang=l;btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.l===l)));document.title=l==='th'?'วรินทร คงจันทร์ Portfolio':'Warinthon Kongjan Portfolio';try{localStorage.setItem('lang',l)}catch(_){}};
+let start='en';try{start=localStorage.getItem('lang')||'en'}catch(_){}
+setLang(start);
+btns.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+route();
+}
+</script>
+</body>
+</html>
